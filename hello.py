@@ -1,0 +1,6 @@
+print("Hello, I'm Said")
+print("I am learning to code")
+print("This is my first program")
+print("Hello, I'm Said")
+name = input("What's your name? ")
+print("Nice to meet you, " + name)
